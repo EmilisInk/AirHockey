@@ -8,6 +8,13 @@ public class Goals : MonoBehaviour
 {
     public bool player1;
 
+    private AudioSource audio;
+
+    private void Start()
+    {
+        audio = GetComponent<AudioSource>();
+    }
+
     private void OnTriggerExit2D(Collider2D other)
     {
 
@@ -24,6 +31,9 @@ public class Goals : MonoBehaviour
 
             other.gameObject.GetComponent<Rigidbody2D>().velocity = Vector2.zero;
             other.transform.position = Vector3.zero;
+
+
+            if(!audio.isPlaying) audio.Play();
         }
     }
 }

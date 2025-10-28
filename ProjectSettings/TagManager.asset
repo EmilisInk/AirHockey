@@ -5,6 +5,8 @@ TagManager:
   serializedVersion: 2
   tags:
   - Puk
+  - Puck2
+  - Enemy
   layers:
   - Default
   - TransparentFX
